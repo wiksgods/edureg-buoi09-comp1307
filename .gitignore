@@ -1,0 +1,21 @@
+# Java / Maven
+java/edureg-java/target/
+*.class
+*.exec
+
+# .NET
+dotnet/*/bin/
+dotnet/*/obj/
+dotnet/**/TestResults/
+*.trx
+*.user
+
+# Evidence screenshots (local report images)
+evidence/
+
+# OS / IDE
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
