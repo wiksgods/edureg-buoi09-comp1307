@@ -34,7 +34,7 @@ class HocLucTest {
 
         // Biên 3.6 (Giỏi ↔ Xuất sắc)
         "3.59,  Giỏi",
-        "3.60,  Giỏi",
+        "3.60,  Xuất sắc",
         "3.61,  Xuất sắc",
 
         // Biên trên 4.0 và giá trị vượt 4.0 không hợp lệ
